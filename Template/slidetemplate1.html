@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>{{ title }}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+      background: #000;
+      color: #fff;
+    }
+
+    .hero-title {
+      font-size: 4.5rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+
+    .tagline {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.4em;
+      opacity: 0.5;
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="relative w-[1280px] h-[720px] flex flex-col items-center justify-center overflow-hidden bg-[#0a0a0a]">
+    <!-- Subtle World Background -->
+    <div class="absolute inset-0">
+      <img
+        src="{{ image.url if image and image.url and 'unsplash' not in image.url else 'https://picsum.photos/1280/720?random=' ~ range(1, 1000)|random }}"
+        class="w-full h-full object-cover opacity-60">
+      <div class="absolute inset-0 bg-gradient-to-b from-black via-black/20 to-black"></div>
+    </div>
+
+    <div class="relative z-10 text-center px-20">
+      <p class="tagline uppercase">
+        {{ company_name|default('TECHNOLOGICAL ADVANCEMENTS') }}
+      </p>
+      <h1 class="hero-title max-w-4xl mx-auto">
+        {{ title }}
+      </h1>
+      <div class="mt-8 flex justify-center gap-2 opacity-30">
+        <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+        <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+        <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+        <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

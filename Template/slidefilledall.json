@@ -1,0 +1,221 @@
+{
+  "slidefilled1": {
+    "title": "Earth's Magnetic Field Reversal",
+    "company_name": "VISIONARY SOLUTIONS INC.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=800",
+      "alt": "Abstract swirling magnetic field visualization"
+    },
+    "background_color": "#4361ee",
+    "title_color": "#ffffff",
+    "subtitle_color": "#ffffff",
+    "accent_color": "#ffffff"
+  },
+  "slidefilled2": {
+    "title": "Introduction",
+    "section_label": "CONCEPT SIGNIFICANCE",
+    "description": "Let's dive into the fascinating concept and the immense significance behind the reversal of Earth's magnetic field.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=800",
+      "alt": "Planet with magnetic field visualization"
+    },
+    "background_color": "#f8fafc",
+    "content_bg_color": "#f1f5f9",
+    "label_color": "#1e293b",
+    "title_color": "#1e293b",
+    "description_color": "#475569"
+  },
+  "slidefilled3": {
+    "title": "Discoveries supporting past magnetic field reversals",
+    "section_label": "HISTORICAL EVIDENCE",
+    "description": "Welcome to a journey through time and space, exploring the mysteries of our planet's magnetic history. Join us as we uncover clues from the past that reveal the fascinating phenomenon of magnetic field reversals.",
+    "image1": {
+      "url": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800",
+      "alt": "Spiraling magnetic field lines visualization"
+    },
+    "image2": {
+      "url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800",
+      "alt": "Abstract blue swirling patterns"
+    },
+    "background_color": "#4361ee",
+    "content_bg_color": "#4361ee",
+    "label_color": "#bfdbfe",
+    "title_color": "#ffffff",
+    "description_color": "#e0e7ff"
+  },
+  "slidefilled4": {
+    "title": "Causes",
+    "columns": [
+      {
+        "number": "01",
+        "label": "GEOMAGNETIC SHIFTS",
+        "description": "Movements in earth's core trigger polarity changes."
+      },
+      {
+        "number": "02",
+        "label": "SOLAR ACTIVITY",
+        "description": "Intense solar flares impact magnetic field stability."
+      },
+      {
+        "number": "03",
+        "label": "GEOLOGICAL EVENTS",
+        "description": "Volcanic eruptions contribute to magnetic field disturbances."
+      }
+    ],
+    "background_color": "#4361ee",
+    "card_bg_color": "#4361ee",
+    "title_color": "#ffffff",
+    "number_color": "#ffffff",
+    "label_color": "#e0e7ff",
+    "description_color": "#e0e7ff",
+    "divider_color": "rgba(255,255,255,0.3)"
+  },
+  "slidefilled5": {
+    "title": "Effects on Earth",
+    "effects": [
+      {
+        "label": "CLIMATE SHIFT",
+        "description": "Magnetic field reversal can cause drastic changes in weather patterns.",
+        "image": {
+          "url": "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=800",
+          "alt": "Swirling atmospheric patterns"
+        }
+      },
+      {
+        "label": "TECHNOLOGICAL DISRUPTION",
+        "description": "Communication systems may fail during magnetic field reversal events.",
+        "image": {
+          "url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800",
+          "alt": "Colorful abstract technological visualization"
+        }
+      }
+    ],
+    "background_color": "#f8fafc",
+    "card_bg_color": "#f1f5f9",
+    "title_color": "#1e293b",
+    "label_color": "#1e293b",
+    "description_color": "#475569"
+  },
+  "slidefilled6": {
+    "title": "Scientific Models",
+    "models": [
+      {
+        "label": "DYNAMO THEORY",
+        "description": "Proposes fluid motions in Earth's outer core generate magnetic field",
+        "image": {
+          "url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800",
+          "alt": "Blue swirling fluid dynamics visualization"
+        }
+      },
+      {
+        "label": "PLATE TECTONICS",
+        "description": "Suggests interactions with tectonic plates influence field orientation",
+        "image": {
+          "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800",
+          "alt": "Geological plate movement patterns"
+        }
+      },
+      {
+        "label": "SOLAR WIND IMPACT",
+        "description": "External forces from sun alter Earth's magnetic alignment",
+        "image": {
+          "url": "https://images.unsplash.com/photo-1614732414444-096e5f1122d5?w=800",
+          "alt": "Abstract atomic and solar orbital visualization"
+        }
+      }
+    ],
+    "background_color": "#f8fafc",
+    "card_bg_color": "#f1f5f9",
+    "title_color": "#1e293b",
+    "label_color": "#1e293b",
+    "description_color": "#475569"
+  },
+  "slidefilled7": {
+    "title": "Geological indicators of magnetic field reversals",
+    "section_label": "GEOLOGICAL RECORDS",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1509664158661-92e7c10c84b4?w=800",
+      "alt": "Layered geological rock formations showing sedimentary patterns"
+    },
+    "background_color": "#f8fafc",
+    "content_bg_color": "#f1f5f9",
+    "label_color": "#1e293b",
+    "title_color": "#1e293b"
+  },
+  "slidefilled8": {
+    "title": "Understanding Human Adaptation",
+    "columns": [
+      {
+        "number": "01",
+        "label": "PHYSIOLOGICAL CHANGES",
+        "description": "Our bodies adjust to new magnetic fields over time."
+      },
+      {
+        "number": "02",
+        "label": "BEHAVIORAL PATTERNS",
+        "description": "Adaptation may influence human behavior and decision-making."
+      },
+      {
+        "number": "03",
+        "label": "CULTURAL EVOLUTION",
+        "description": "New traditions and customs might emerge in response to magnetic shifts."
+      }
+    ],
+    "background_color": "#4361ee",
+    "card_bg_color": "#4361ee",
+    "title_color": "#ffffff",
+    "number_color": "#ffffff",
+    "label_color": "#e0e7ff",
+    "description_color": "#e0e7ff",
+    "divider_color": "rgba(255,255,255,0.3)"
+  },
+  "slidefilled9": {
+    "title": "Implementing Mitigation Plans",
+    "steps": [
+      {
+        "label": "First step",
+        "offset": 0,
+        "width": 20
+      },
+      {
+        "label": "Second step",
+        "offset": 15,
+        "width": 30
+      },
+      {
+        "label": "Third step",
+        "offset": 40,
+        "width": 20
+      },
+      {
+        "label": "Final step",
+        "offset": 55,
+        "width": 35
+      }
+    ],
+    "phases": [
+      { "label": "PHASE 1" },
+      { "label": "PHASE 2" },
+      { "label": "PHASE 3" },
+      { "label": "PHASE 4" },
+      { "label": "PHASE 5" }
+    ],
+    "background_color": "#f8fafc",
+    "card_bg_color": "#f1f5f9",
+    "title_color": "#1e293b",
+    "step_bar_color": "#4361ee",
+    "step_text_color": "#4361ee",
+    "phase_label_color": "#64748b",
+    "grid_line_color": "#cbd5e1"
+  },
+  "slidefilled10": {
+    "title": "Summarizing findings and implications of reversals",
+    "section_label": "CONCLUSION",
+    "background_color": "#f8fafc",
+    "radial_center_color": "#6366f1",
+    "radial_outer_color": "#4338ca",
+    "label_color": "#4361ee",
+    "title_color": "#ffffff",
+    "accent_color": "#ffffff"
+  }
+}

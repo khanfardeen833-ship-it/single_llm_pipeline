@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>{{ title }}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+      background: #4361ee;
+      color: #fff;
+    }
+
+    .glass-box {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+    }
+  </style>
+</head>
+
+<body class="bg-[#4361ee]">
+  <div class="relative w-[1280px] h-[720px] p-24 flex flex-col justify-between overflow-hidden">
+    <div class="relative z-10">
+      <p class="text-[0.65rem] font-bold tracking-[0.4em] uppercase opacity-60 mb-6">
+        {{ section_label|default('CORE ARCHITECTURE') }}
+      </p>
+      <h2 class="text-6xl font-800 leading-tight tracking-tight text-white max-w-2xl">
+        {{ title }}
+      </h2>
+    </div>
+
+    <div class="flex gap-8 relative z-10 pt-12">
+      {% for column in columns %}
+      <div class="flex-1 glass-box p-10 space-y-6">
+        <div class="flex items-center justify-between">
+          <span class="text-4xl font-800 opacity-20">{{ column.number|default(loop.index0 + 1) }}</span>
+          <div class="w-8 h-1 bg-white opacity-20 rounded-full"></div>
+        </div>
+        <div class="space-y-4">
+          <p class="text-[0.65rem] font-bold tracking-[0.2em] uppercase opacity-40">
+            {{ column.label }}
+          </p>
+          <p class="text-lg font-medium leading-relaxed opacity-90">
+            {{ column.description }}
+          </p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <!-- Decorative Blurs -->
+    <div class="absolute top-[-20%] right-[-10%] w-[500px] h-[500px] bg-white opacity-10 rounded-full blur-[100px]">
+    </div>
+    <div class="absolute bottom-[-20%] left-[-10%] w-[400px] h-[400px] bg-blue-400 opacity-20 rounded-full blur-[80px]">
+    </div>
+  </div>
+</body>
+
+</html>

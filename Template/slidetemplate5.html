@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>{{ title }}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+      background: #000;
+      color: #fff;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(25px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .img-hover {
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .img-container:hover .img-hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="relative w-[1280px] h-[720px] overflow-hidden p-20 flex flex-col justify-center"
+    style="background-color: {{ background_color }};">
+    <!-- Abstract Design -->
+    <div class="absolute -bottom-20 -left-20 w-80 h-80 rounded-full opacity-10 filter blur-[80px]"
+      style="background: {{ accent_color }};"></div>
+
+    <div class="relative z-10 mb-16 px-4">
+      <h2 class="text-5xl font-bold mb-6 tracking-tight" style="color: {{ title_color }}">{{ title }}</h2>
+      <div class="h-1.5 w-32 rounded-full" style="background-color: {{ accent_color }};"></div>
+    </div>
+
+    <!-- Effect Cards -->
+    <div class="relative z-10 flex gap-10">
+      {% for effect in effects %}
+      <div class="flex-1 glass p-8 rounded-[3rem] space-y-8 img-container shadow-2xl">
+        <div class="h-[300px] overflow-hidden rounded-[2rem]">
+          <img src="{{ effect.image.url }}" alt="{{ effect.image.alt }}" class="w-full h-full object-cover img-hover"
+            onerror="this.src='https://images.unsplash.com/photo-1518770660439-4636190af475?w=600'">
+        </div>
+        <div class="px-4">
+          <p style="color:{{ accent_color }};" class="text-xs font-bold tracking-[0.4em] mb-4 uppercase opacity-60">
+            {{ effect.label }}
+          </p>
+          <p class="text-lg leading-relaxed opacity-80" style="color: {{ description_color }}">
+            {{ effect.description }}
+          </p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</body>
+
+</html>

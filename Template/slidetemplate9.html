@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>{{ title }}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+      background: #000;
+      color: #fff;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.02);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .step-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      position: absolute;
+      left: -5px;
+      top: 15px;
+      z-index: 20;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="relative w-[1280px] h-[720px] overflow-hidden p-12 flex flex-col items-center justify-center"
+    style="background-color: {{ background_color }};">
+
+    <div class="relative z-10 mb-10 text-center">
+      <h2 class="text-5xl font-bold mb-4" style="color: {{ title_color }}">{{ title }}</h2>
+      <div class="w-24 h-1 rounded-full mx-auto" style="background-color: {{ accent_color }};"></div>
+    </div>
+
+    <!-- Timeline Wrapper -->
+    <div class="relative z-10 w-full max-w-5xl px-10">
+      <!-- Steps Container - Using smaller spacing -->
+      <div class="space-y-6">
+        {% for step in steps %}
+        <div class="relative pl-10">
+          <!-- Connector Line -->
+          <div class="absolute left-0 top-0 bottom-0 w-px opacity-20" style="background-color: {{ accent_color }};">
+          </div>
+
+          <div class="glass p-5 rounded-[1.5rem] flex items-center justify-between shadow-lg">
+            <div class="space-y-0.5">
+              <span class="text-[10px] font-bold tracking-[0.3em] uppercase opacity-40"
+                style="color: {{ accent_color }}">STEP {{ loop.index }}</span>
+              <p class="text-xl font-bold" style="color: {{ step_text_color }}">{{ step.label }}</p>
+            </div>
+            <!-- Progress Bar -->
+            <div class="w-1/2 bg-white/5 h-1.5 rounded-full overflow-hidden">
+              <div class="h-full rounded-full opacity-60"
+                style="width: {{ step.width }}%; background-color: {{ accent_color }};"></div>
+            </div>
+          </div>
+
+          <!-- Animated Dot -->
+          <div class="step-dot" style="background-color: {{ accent_color }}; box-shadow: 0 0 10px {{ accent_color }};">
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+
+      <!-- Phase Footer - Reduced margin -->
+      <div class="flex mt-10 justify-between opacity-30 px-4">
+        {% for phase in phases %}
+        <div class="flex-1 text-center border-t border-white/5 pt-3">
+          <p class="text-[9px] font-bold tracking-[0.4em] uppercase">{{ phase.label }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

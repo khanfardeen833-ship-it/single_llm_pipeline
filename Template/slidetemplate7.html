@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>{{ title }}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+      background: #000;
+      color: #fff;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="relative w-[1280px] h-[720px] overflow-hidden flex items-center bg-black">
+    <!-- Split Layout Cover -->
+    <div class="w-1/2 h-full relative">
+      <img src="{{ image.url }}" alt="{{ image.alt }}" class="w-full h-full object-cover"
+        onerror="this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800'">
+      <div class="absolute inset-0 bg-gradient-to-r from-transparent to-black"></div>
+    </div>
+
+    <!-- Right Side Content -->
+    <div class="w-1/2 px-20">
+      <div class="relative">
+        <div class="absolute -left-10 top-0 w-1 h-32 rounded-full" style="background-color: {{ accent_color }};"></div>
+        <p style="color:{{ accent_color }};" class="text-sm font-bold tracking-[0.5em] mb-10 uppercase opacity-60">
+          {{ section_label }}
+        </p>
+        <h2 class="text-7xl font-bold leading-[1.1]" style="color: {{ title_color }}">
+          {{ title }}
+        </h2>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

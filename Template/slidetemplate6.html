@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>{{ title }}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+      background: #000;
+      color: #fff;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.02);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .neon-border {
+      border-top: 2px solid {
+          {
+          accent_color
+        }
+      }
+
+      ;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="relative w-[1280px] h-[720px] overflow-hidden p-16 flex flex-col justify-center"
+    style="background-color: {{ background_color }};">
+    <div class="absolute top-[-100px] right-[-100px] w-[500px] h-[500px] rounded-full opacity-5 blur-[120px]"
+      style="background: {{ accent_color }};"></div>
+
+    <div class="relative z-10 mb-12">
+      <h2 class="text-5xl font-bold mb-4" style="color: {{ title_color }}">{{ title }}</h2>
+      <div class="w-24 h-1.5 rounded-full" style="background-color: {{ accent_color }};"></div>
+    </div>
+
+    <!-- Model Columns -->
+    <div class="relative z-10 flex gap-8">
+      {% for model in models %}
+      <div class="flex-1 glass p-6 rounded-[2rem] neon-border flex flex-col">
+        <div class="rounded-[1.5rem] overflow-hidden h-[240px] mb-8">
+          <img src="{{ model.image.url }}" alt="{{ model.image.alt }}" class="w-full h-full object-cover"
+            onerror="this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400'">
+        </div>
+        <div class="px-2 pb-4">
+          <p style="color:{{ accent_color }};" class="text-[10px] font-bold tracking-[0.4em] mb-4 uppercase opacity-50">
+            {{ model.label }}
+          </p>
+          <p class="text-base leading-relaxed opacity-70" style="color: {{ description_color }}">
+            {{ model.description }}
+          </p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</body>
+
+</html>
